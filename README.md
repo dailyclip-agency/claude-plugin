@@ -7,12 +7,13 @@ Connectez Claude à votre compte [DailyClip](https://dailyclip.agency) : agenda 
 Dans Claude Code :
 
 ```
-claude plugin install dailyclip --marketplace dailyclip-agency/claude-plugin
+claude plugin marketplace add dailyclip-agency/claude-plugin
+claude plugin install dailyclip@dailyclip
 ```
 
 Puis lancez `/mcp`, choisissez `dailyclip` et « Authenticate » : votre navigateur s'ouvre, connectez-vous à DailyClip et cliquez sur « Autoriser ». Aucune clé à copier.
 
-Vous pouvez aussi demander à Claude : « Installe le plugin DailyClip depuis la marketplace `dailyclip-agency/claude-plugin` ».
+Vous pouvez aussi demander à Claude : « Installe le plugin DailyClip : ajoute la marketplace `dailyclip-agency/claude-plugin`, puis installe `dailyclip@dailyclip` ».
 
 ## Ce que contient le plugin
 
