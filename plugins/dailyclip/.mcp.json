@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dailyclip": {
+      "type": "http",
+      "url": "https://api.dailyclip.agency/mcp"
+    }
+  }
+}

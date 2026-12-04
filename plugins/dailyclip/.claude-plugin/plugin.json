@@ -1,0 +1,12 @@
+{
+  "name": "dailyclip",
+  "version": "1.0.0",
+  "description": "Connectez Claude à votre compte DailyClip : agenda de publications, performances, analytics YouTube, commentaires et tickets.",
+  "author": {
+    "name": "DailyClip",
+    "url": "https://dailyclip.agency"
+  },
+  "homepage": "https://dailyclip.agency",
+  "license": "MIT",
+  "keywords": ["dailyclip", "social-media", "youtube", "analytics", "mcp"]
+}
